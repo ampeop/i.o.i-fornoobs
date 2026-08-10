@@ -1,9 +1,12 @@
 # i.o.i-fornoobs
 <html> lang=english 
-<description> Enforcing new way of learning how to day trade. No fees, No gimmicks. Including live stock charts so you are able to see the graph move in real time.
+
+  <description> Enforcing new way of learning how to day trade. No fees, No gimmicks. Including live stock charts so you are able to see the graph move in real time.
+
 <head>
 <title> Insights On Investments</title/head 
-background-color:#00880000
+
+  background-color:#00880000
 font size:14px
 font-weight;BOLD
   
