@@ -1,5 +1,5 @@
 # i.o.i-fornoobs
-<html> lang=english 
+<html>  
 
   <description> Enforcing new way of learning how to day trade. No fees, No gimmicks. Including live stock charts so you are able to see the graph move in real time.
 
