@@ -12,7 +12,7 @@ font-weight;BOLD
   "negativePrompt": "text, watermark, numbers, blue, red, colorful"
 
 tags = day trading, stocks, investing, education, finance, simulator
-  image = https://user.uploads.dev/file/cab460d396c63dbfa66cf2ceaa7efa0a.jpg
+  image = (https://user.uploads.dev/file/cab460d396c63dbfa66cf2ceaa7efa0a.jpg)
 
 ai = {import:ai-text-plugin}
 comments = {import:comments-plugin}
