@@ -186,4 +186,4 @@ lessons
       Low-cost index funds such as the S&P 500 give you instant diversification in one purchase.
       Diversify across companies, sectors and countries to soften any single loss.
       Dollar-cost averaging means investing a fixed amount on a schedule, whatever the price, to smooth out market swings.
-      Compounding: an average return of 7% a year roughly doubles your money every ten years.
+      Compounding: an average return of 7% a year roughly doubles your money every ten years. 
